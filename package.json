@@ -44,7 +44,7 @@
     "style-loader": "^4.0.0",
     "url-loader": "^3.0.0",
     "webpack": "^5.104.1",
-    "webpack-cli": "^5.1.4"
+    "webpack-cli": "^7.0.2"
   },
   "scripts": {
     "lint": "eslint app main.js",
