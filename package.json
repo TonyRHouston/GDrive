@@ -15,7 +15,7 @@
     "command-line-args": "^6.0.1",
     "deep-equal": "^2.0.1",
     "delay": "^7.0.0",
-    "ejs": "^4.0.1",
+    "ejs": "^5.0.2",
     "express": "^5.1.0",
     "file-loader": "^5.0.2",
     "font-awesome": "^4.7.0",
